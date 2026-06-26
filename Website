@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D-Druck Express-Service | Teile in 72h</title>
+    <style>
+        :root {
+            --primary: #007BFF;
+            --dark: #222;
+            --light: #f8f9fa;
+            --accent: #28a745;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #111, #333);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #ccc;
+        }
+
+        .badge {
+            background-color: var(--accent);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--primary);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .cta-section {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-top: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+            color: #777;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Präzise Kunststoffteile nach Plan</h1>
+        <p>3D-Druck im Express-Verfahren – Perfekt für Prototypen und Kleinserien</p>
+        <span class="badge">In 72 Stunden geliefert</span>
+    </header>
+
+    <div class="container">
+        
+        <div class="grid">
+            <div class="card">
+                <h3>⚡ Express-Lieferung</h3>
+                <p>Zeit ist Geld. Wir fertigen Ihre Bauteile exakt nach Ihren Vorgaben und liefern sie innerhalb von <strong>72 Stunden</strong> aus.</p>
+            </div>
+
+            <div class="card">
+                <h3>📐 Bauraum & Maße</h3>
+                <p>Wir drucken Ihre Wunsch-Geometrien im kompakten bis mittleren Format bis zu einer maximalen Größe von <strong>180 x 180 x 180 mm</strong>.</p>
+            </div>
+
+            <div class="card">
+                <h3>🧵 Materialauswahl</h3>
+                <p>Wählen Sie das passende Material für Ihre Anwendung:</p>
+                <ul>
+                    <li><strong>PLA:</strong> Ideal für detaillierte Konzeptmodelle und Anschauungsobjekte.</li>
+                    <li><strong>PETG:</strong> Robust, temperaturstabil und mechanisch belastbarer.</li>
+                </ul>
+            </div>
+
+            <div class="card" style="grid-column: 1 / -1;">
+                <h3>🛠️ Datengrundlage: Datei oder Skizze</h3>
+                <p>Wir machen es Ihnen einfach. Die Fertigung erfolgt flexibel nach Ihren vorhandenen Vorlagen:</p>
+                <ul>
+                    <li><strong>Direkt nach 3D-Datei:</strong> Senden Sie uns Ihre fertigen CAD-Daten (z.B. STL, STEP).</li>
+                    <li><strong>Nach einfacher Skizze:</strong> Sie haben keine 3D-Datei? Kein Problem! Wir erstellen das 3D-Modell basierend auf Ihrer Handzeichnung oder bemaßten Skizze (gegen Aufpreis).</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Jetzt unverbindliches Angebot anfordern</h2>
+            <p>Schicken Sie uns Ihre Daten, Pläne oder Skizzen einfach per E-Mail. Wir starten sofort mit der Kalkulation.</p>
+            <a href="mailto:parts@gmail.com?subject=Anfrage: 3D-Druck 72h-Service" class="btn">Anfrage senden an parts@gmail.com</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ihr Firmenname / 3D-Druck Service. Alle Rechte vorbehalten.</p>
+    </footer>
+
+</body>
+</html>
